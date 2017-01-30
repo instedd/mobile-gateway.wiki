@@ -4,14 +4,14 @@ Follow these steps to send your Local Gateway's activity logs to InSTEDD:
 
 ![Click Start button | width = 4px](images/start.png)
 
-2. Once the gateway started, click "Menu", then click "Send Activity log":
+1. Once the gateway started, click "Menu", then click "Send Activity log":
 
 ![Click Menu button](images/menu.png)
 
-3. Click "Ok" on the confirmation message:
+1. Click "Ok" on the confirmation message:
 
 ![Click Ok](images/dialog.png)
 
-4. Done! If everything went well, you should see an "Activity log sent" message like the one in the image below:
+1. Done! If everything went well, you should see an "Activity log sent" message like the one in the image below:
 
 ![See toast](images/toast.png)
